@@ -8712,6 +8712,7 @@
   status: compatible
   included-in: [tlc3, arxiv10, ol10]
   priority: 2
+  issues: [1730]
   closed-issues: [22,38,554,714,1192]
   comments: "A longtable with page breaks works with pdftex only if at least
              latex-dev from February 2025 is used."
@@ -9784,6 +9785,7 @@
   included-in: [arxiv001, ol0.1]
   subpackages: [pdfbase]
   priority: 7
+  issues: [1739]
   closed-issues: [868]
   tests: false
   tasks: needs tests
@@ -17702,11 +17704,13 @@
 
 - name: titlepic
   type: package
-  status: compatible
+  status: partially-compatible
   included-in: [ol0.02]
   priority: 9
   tests: true
-  updated: 2026-06-30
+  issues: [1740]
+  comments: "Overwrites tagging code's redefinitions of `\\maketitle`."
+  updated: 2026-11-28
 
 - name: titleps
   type: package
