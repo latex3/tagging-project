@@ -18,11 +18,11 @@ checkconfigs = {
 }
 checkruns = 4
 
-installfiles       = installfiles       or {"*.ltx","*.sty","*.cls","*.bib",
-                                            "*.eps","*eps-converted-to.pdf",
-                                            "*svg-tex.pdf","*.pdf_tex","*.ods",
-                                            "*.png","*.svg","*.mf","*.bbl","*.bst",
-					    "*mathml.html"}
+installfiles = installfiles or {"*.ltx","*.sty","*.cls","*.bib",
+                                "*.eps","*eps-converted-to.pdf",
+                                "*svg-tex.pdf","*.pdf_tex","*.ods",
+                                "*.png","*.svg","*.mf","*.bbl","*.bst",
+                                "*mathml.html","*.prc"}
 
 
 local pdf_structure do
