@@ -33,7 +33,7 @@ jobs:
     steps:
       # Boilerplate
       - name: Checkout repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
       - name: Install TeX Live
         id: texlive
         uses: zauguin/install-texlive@v4
@@ -156,7 +156,7 @@ jobs:
     steps:
       # Boilerplate
       - name: Checkout repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
       - name: libglut3 and libpdf-api2-perl
         uses: awalsh128/cache-apt-pkgs-action@v1.6.3
         with:
