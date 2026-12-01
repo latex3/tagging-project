@@ -12,6 +12,6 @@ jobs:
   validate-yaml-tagging-status-list:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
       - name: Validate YAML tagging status list
         run: yamllint -c _data/_config_yamllint.yml _data/tagging-status.yml
