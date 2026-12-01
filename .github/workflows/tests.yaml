@@ -163,7 +163,7 @@ jobs:
           packages: freeglut3-dev libpdf-api2-perl
           version: v1
       - name: Restore TeX Live from cache
-        uses: actions/cache/restore@v5
+        uses: actions/cache/restore@v6
         with:
           path: ~/texlive
           key: ${{ needs.texlive-cache.outputs.cache_key }}
