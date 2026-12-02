@@ -1,0 +1,80 @@
+<PDF version="2.0">
+ <StructTreeRoot>
+  <Document xmlns="http://iso.org/pdf2/ssn"
+    >
+   <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+      rolemaps-to="Part"
+     >
+    <verbatim xmlns="https://www.latex-project.org/ns/dflt"
+       rolemaps-to="Code"
+      >
+     <codeline xmlns="https://www.latex-project.org/ns/dflt"
+        rolemaps-to="Sub"
+       >
+      <?MarkedContent page="1" ?>\usepackage[hmargin=3cm]{geometry}
+     </codeline>
+     <codeline xmlns="https://www.latex-project.org/ns/dflt"
+        rolemaps-to="Sub"
+       >
+      <?MarkedContent page="1" ?>\begin{document}
+     </codeline>
+     <codeline xmlns="https://www.latex-project.org/ns/dflt"
+        rolemaps-to="Sub"
+       >
+      <?MarkedContent page="1" ?>L1
+     </codeline>
+     <codeline xmlns="https://www.latex-project.org/ns/dflt"
+        rolemaps-to="Sub"
+       >
+      <?MarkedContent page="1" ?>\newgeometry{left=3cm,right=1cm,bottom=0.1cm}
+     </codeline>
+     <codeline xmlns="https://www.latex-project.org/ns/dflt"
+        rolemaps-to="Sub"
+       >
+      <?MarkedContent page="1" ?>\savegeometry{L2}
+     </codeline>
+     <codeline xmlns="https://www.latex-project.org/ns/dflt"
+        rolemaps-to="Sub"
+       >
+      <?MarkedContent page="1" ?>L2 (new, saved)
+     </codeline>
+     <codeline xmlns="https://www.latex-project.org/ns/dflt"
+        rolemaps-to="Sub"
+       >
+      <?MarkedContent page="1" ?>\restoregeometry
+     </codeline>
+     <codeline xmlns="https://www.latex-project.org/ns/dflt"
+        rolemaps-to="Sub"
+       >
+      <?MarkedContent page="1" ?>L1 (restored)
+     </codeline>
+     <codeline xmlns="https://www.latex-project.org/ns/dflt"
+        rolemaps-to="Sub"
+       >
+      <?MarkedContent page="1" ?>\newgeometry{margin=1cm,includefoot}
+     </codeline>
+     <codeline xmlns="https://www.latex-project.org/ns/dflt"
+        rolemaps-to="Sub"
+       >
+      <?MarkedContent page="1" ?>L3 (new)
+     </codeline>
+     <codeline xmlns="https://www.latex-project.org/ns/dflt"
+        rolemaps-to="Sub"
+       >
+      <?MarkedContent page="1" ?>\loadgeometry{L2}
+     </codeline>
+     <codeline xmlns="https://www.latex-project.org/ns/dflt"
+        rolemaps-to="Sub"
+       >
+      <?MarkedContent page="1" ?>L2 (loaded)
+     </codeline>
+     <codeline xmlns="https://www.latex-project.org/ns/dflt"
+        rolemaps-to="Sub"
+       >
+      <?MarkedContent page="1" ?>\end{document}
+     </codeline>
+    </verbatim>
+   </semantic-para>
+  </Document>
+ </StructTreeRoot>
+</PDF>
