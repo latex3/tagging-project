@@ -8674,6 +8674,13 @@
   luatex-only: true
   updated: 2026-08-29
 
+- name: logreq
+  type: package
+  status: compatible
+  priority: 9
+  tests: false
+  updated: 2026-12-03
+
 - name: logsys
   type: package
   status: compatible
@@ -10564,6 +10571,14 @@
   priority: 9
   tests: false
   updated: 2026-09-12
+
+- name: ncolumn
+  type: package
+  status: compatible
+  priority: 9
+  tests: true
+  package-repository: "https://github.com/munepi/ncolumn"
+  updated: 2026-12-03
 
 - name: needspace
   type: package
@@ -16091,6 +16106,7 @@
 
 - name: thmtools
   type: package
+  subpackages: [aliasctr,parseargs,thm-amsthm,thm-autoref,thm-beamer,thmdef-mdframed,thmdef-shaded,thmdef-thmbox,thm-kv,thm-listof,thm-llncs,thm-ntheorem,thm-patch,unique]
   status: currently-incompatible
   included-in: [tlc3, arxiv01, ol1]
   priority: 2
@@ -19224,6 +19240,13 @@
   tests: true
   comments: "Missing correct Ruby annotation. Only works with pdftex and xetex."
   updated: 2024-07-30
+
+- name: xprintlen
+  type: package
+  status: compatible
+  priority: 9
+  tests: false
+  updated: 2026-12-03
 
 - name: xq
   type: package

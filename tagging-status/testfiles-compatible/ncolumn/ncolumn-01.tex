@@ -1,0 +1,29 @@
+\DocumentMetadata{tagging=on}
+\documentclass{article}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{ncolumn}
+\ncolumnsetup{footnotes=span,footnote-columns=2}
+\usepackage{kantlipsum}
+
+\title{ncolumn tagging test}
+
+\begin{document}
+
+\ncolumn{3}[\section{Some section}]
+\kant[1-2]
+text\footnote{\kant[1][1]\kant[2][1]}
+\begin{figure*}
+Some figure
+\caption{Some caption}
+\end{figure*}
+more text\footnote{Another footnote}
+\kant[3-4]
+\begin{figure*}[span=2,at=br]
+Another figure
+\caption{Another caption}
+\end{figure*}
+text\marginpar{foo}
+\kant[5-12]
+\spanblock[span=3,at=tl]{\section{A large heading}}
+\kant[1-3]
+\end{document}
