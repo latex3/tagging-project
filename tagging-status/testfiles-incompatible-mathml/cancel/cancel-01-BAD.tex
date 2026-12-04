@@ -9,7 +9,7 @@
 
 \UseName{sys_if_engine_opentype:T}{\usepackage{lua-unicode-math}}
 \usepackage{cancel}
-
+\let\OriginalPictureCmds\relax% package needs update
 \title{cancel tagging test}
 
 \begin{document}
@@ -19,6 +19,8 @@ text \cancel{blub} $\cancel{\sum}$
 text \bcancel{blub} $\bcancel{\sum}$
 
 text \xcancel{blub} $\xcancel{\sum}$
+
+text \hcancel{blub} $\hcancel{\sum}$
 
 $\cancelto{A}{\sum}$
 \end{document}
