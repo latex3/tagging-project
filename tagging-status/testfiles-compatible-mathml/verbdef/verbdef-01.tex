@@ -7,6 +7,9 @@
   }
 \documentclass{article}
 \usepackage{verbdef}
+\ifdefined\Uchar
+  \usepackage{lua-unicode-math}
+\fi
 
 \title{verbdef tagging test}
 
@@ -31,5 +34,9 @@ normal text
 \verb|normal verb %^_|
 
 \section{\demo}
+
+$a=\demo$
+
+$b=\stardemo$
 
 \end{document}
