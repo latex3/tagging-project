@@ -17,13 +17,6 @@
      <?MarkedContent page="1" ?>  
      <?MarkedContent page="1" ?>A list inside the block
     </section-heading>
-    <Figure xmlns="http://iso.org/pdf2/ssn"
-       alt="example-image-a.pdf"
-       xmlns:Layout="http://iso.org/pdf/ssn/Layout"
-       Layout:BBox="{ 364.09363, 558.6555, 477.47946, 643.69313 }"
-      >
-     <?MarkedContent page="1" ?>
-    </Figure>
     <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
        rolemaps-to="Part"
       >
@@ -32,6 +25,13 @@
         Layout:TextAlign="Justify"
         rolemaps-to="P"
        >
+      <Figure xmlns="http://iso.org/pdf2/ssn"
+         alt="example-image-a.pdf"
+         xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+         Layout:BBox="{ 364.09363, 558.6555, 477.47946, 643.69313 }"
+        >
+       <?MarkedContent page="1" ?>
+      </Figure>
       <?MarkedContent page="1" ?>A short introduction to the list.
      </text-block>
      <itemize xmlns="https://www.latex-project.org/ns/dflt"
@@ -226,13 +226,6 @@
        <itembody xmlns="https://www.latex-project.org/ns/dflt"
           rolemaps-to="LBody"
          >
-        <Figure xmlns="http://iso.org/pdf2/ssn"
-           alt="example-image-b.pdf"
-           xmlns:Layout="http://iso.org/pdf/ssn/Layout"
-           Layout:BBox="{ 158.67497, 278.048, 243.71434, 341.82713 }"
-          >
-         <?MarkedContent page="1" ?>
-        </Figure>
         <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
            rolemaps-to="Part"
           >
@@ -241,6 +234,13 @@
             Layout:TextAlign="Justify"
             rolemaps-to="P"
            >
+          <Figure xmlns="http://iso.org/pdf2/ssn"
+             alt="example-image-b.pdf"
+             xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+             Layout:BBox="{ 158.67497, 278.048, 243.71434, 341.82713 }"
+            >
+           <?MarkedContent page="1" ?>
+          </Figure>
           <?MarkedContent page="1" ?>The block comes first in this item: the label stays in the margin, beside the image. The text of the item runs beside the image and is narrowed like any other paragraph of the block. The text of the item runs beside the image and is narrowed like any other paragraph of the block. The text of the item runs beside the image and is narrowed like any other paragraph of the block. The text of the item runs beside the image and is narrowed like any other paragraph of the block.
          </text-block>
         </semantic-para>

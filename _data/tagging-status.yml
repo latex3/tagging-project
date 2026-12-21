@@ -3169,13 +3169,12 @@
 
 - name: ccicons
   type: package
-  status: partially-compatible
+  status: compatible
   included-in: [arxiv001, ol0.1]
   priority: 7
-  comments: "Symbols need Alt/ActualText."
   tests: true
   package-repository: "https://github.com/ummels/ccicons"
-  updated: 2024-07-29
+  updated: 2026-12-19
 
 - name: cellspace
   type: package
@@ -8002,14 +8001,14 @@
 
 - name: keyfloat
   type: package
-  status: currently-incompatible
+  status: partially-compatible
   included-in: [tlc3]
   priority: 2
   issues: [344]
   package-repository: "https://github.com/bdtc/keyfloat"
   tests: true
-  tasks: needs more tests
-  updated: 2024-07-29
+  tasks: needs more tests; check after package update
+  updated: 2026-12-21
 
 - name: keystroke
   type: package
@@ -18849,13 +18848,12 @@
   type: package
   status: partially-compatible
   priority: 9
-  comments: "Can currently only handle simple text and images being wrapped.
-             `\\parbox`, `minipage`, `tabular`, and footnotes are not tagged correctly
-             in the wrapped content."
+  comments: "Tagging of footnotes is not correct. Could possibly be
+             improve by tagging as `Aside`s."
   external-issues: ["https://github.com/antnardo/wrapblock/issues/1"]
   tests: true
   package-repository: "https://github.com/antnardo/wrapblock"
-  updated: 2026-11-19
+  updated: 2026-12-21
 
 - name: wrapfig
   type: package

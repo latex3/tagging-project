@@ -17,13 +17,6 @@
      <?MarkedContent page="1" ?> 
      <?MarkedContent page="1" ?>A list inside the block
     </section-heading>
-    <Figure xmlns="http://iso.org/pdf2/ssn"
-       alt="example-image-a.pdf"
-       xmlns:Layout="http://iso.org/pdf/ssn/Layout"
-       Layout:BBox="{ 364.09363, 558.7478, 477.47946, 643.78543 }"
-      >
-     <?MarkedContent page="1" ?>
-    </Figure>
     <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
        rolemaps-to="Part"
       >
@@ -32,6 +25,14 @@
         Layout:TextAlign="Justify"
         rolemaps-to="P"
        >
+      <?MarkedContent page="1" ?>
+      <Figure xmlns="http://iso.org/pdf2/ssn"
+         alt="example-image-a.pdf"
+         xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+         Layout:BBox="{ 364.09363, 558.7478, 477.47946, 643.78543 }"
+        >
+       <?MarkedContent page="1" ?>
+      </Figure>
       <?MarkedContent page="1" ?>A short introduction to the list.
      </text-block>
      <itemize xmlns="https://www.latex-project.org/ns/dflt"
@@ -226,13 +227,6 @@
        <itembody xmlns="https://www.latex-project.org/ns/dflt"
           rolemaps-to="LBody"
          >
-        <Figure xmlns="http://iso.org/pdf2/ssn"
-           alt="example-image-b.pdf"
-           xmlns:Layout="http://iso.org/pdf/ssn/Layout"
-           Layout:BBox="{ 158.66888, 278.17204, 243.70825, 341.95117 }"
-          >
-         <?MarkedContent page="1" ?>
-        </Figure>
         <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
            rolemaps-to="Part"
           >
@@ -241,6 +235,14 @@
             Layout:TextAlign="Justify"
             rolemaps-to="P"
            >
+          <?MarkedContent page="1" ?>
+          <Figure xmlns="http://iso.org/pdf2/ssn"
+             alt="example-image-b.pdf"
+             xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+             Layout:BBox="{ 158.66888, 278.17204, 243.70825, 341.95117 }"
+            >
+           <?MarkedContent page="1" ?>
+          </Figure>
           <?MarkedContent page="1" ?>The block comes first in this item: the label staysin the margin, beside the image. The text of theitem runs beside the image and is narrowed like anyother paragraph of the block. The text of the itemruns beside the image and is narrowed like any otherparagraph of the block. The text of the item runsbeside the image and is narrowed like any other paragraph of the block.The text of the item runs beside the image and is narrowed like any otherparagraph of the block.
          </text-block>
         </semantic-para>
