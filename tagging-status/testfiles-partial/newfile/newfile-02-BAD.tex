@@ -1,0 +1,21 @@
+\begin{filecontents}[noheader]{myfile.txt}
+blub foo baz
+$# %^&%
+\end{filecontents}
+\DocumentMetadata{tagging=on}
+\documentclass{article}
+\usepackage{newfile}
+
+\begin{document}
+
+\newinputstream{mystream}
+\newinputstream{mystreamtwo}
+\openinputfile{myfile.txt}{mystream}
+\openinputfile{myfile.txt}{mystreamtwo}
+
+text
+
+\readverbatim{mystream}
+\readverbatim*{mystreamtwo}
+
+\end{document}

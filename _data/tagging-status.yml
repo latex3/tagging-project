@@ -10617,13 +10617,13 @@
 
 - name: newfile
   type: package
-  status: unchecked
+  status: partially-compatible
   included-in: [ol0.02]
   priority: 9
-  tests: false
-  tasks: needs tests
+  tests: true
+  issues: [1785]
   package-repository: "https://github.com/LaTeX-Package-Repositories/herries-press"
-  updated: 2026-01-23
+  updated: 2026-12-24
 
 - name: newfloat
   type: package
