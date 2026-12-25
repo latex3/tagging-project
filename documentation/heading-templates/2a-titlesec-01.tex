@@ -1,0 +1,120 @@
+%{% raw %}
+\DocumentMetadata
+  { lang=en-US, pdfversion=2.0, pdfstandard=ua-2, tagging=on }
+
+\documentclass[twoside]{article}
+
+\usepackage{color,kantlipsum}
+\usepackage[explicit]{titlesec}
+
+\scrollmode % for the \ShowInstanceValues below
+
+\begin{document}
+
+\title{Testing \texttt{\string\titleformat} declarations}
+\author{Frank Mittelbach}
+\maketitle
+
+\section{A Standard Section}  \kant[1][1-2]
+
+\ShowInstanceValues{heading}{section}
+\ShowInstanceValues{headformat}{section}
+
+%------------------------------
+
+\DebugHeadingsOn
+
+\titleformat{\section}[runin]
+    {\normalfont\scshape}
+    {\S\,\oldstylenums{\thesection}.}
+    {.5em}
+    {\textcolor{blue}{#1}}
+    [.]
+
+\ShowInstanceValues{heading}{section}
+\ShowInstanceValues{headformat}{section}
+
+\section{A run-in section}  \kant[1][1-2]
+
+The declaration for this section was:
+\begin{verbatim}
+\titleformat{\section}[runin]
+    {\normalfont\scshape}
+    {\S\,\oldstylenums{\thesection}.}
+    {.5em}
+    {\textcolor{blue}{#1}}
+    [.]
+\end{verbatim}
+
+%------------------------------
+
+
+\titleformat{\section}[block]
+    {\normalfont\sffamily\large\centering}
+    {\Roman{section}}
+    {11pt}
+    {\textcolor{red}{#1}}
+
+\ShowInstanceValues{heading}{section}
+\ShowInstanceValues{headformat}{section}
+
+
+\section{A block section}  \kant[1][3-4]
+
+The declaration for this section was:
+\begin{verbatim}
+\titleformat{\section}[block]
+    {\normalfont\sffamily\large\centering}
+    {\Roman{section}}
+    {11pt}
+    {\textcolor{red}{#1}}
+\end{verbatim}
+
+%------------------------------
+
+\titleformat{\section}[hang]
+    {\huge\fillast\color{blue}}
+    {\scshape section \thesection}
+    {7.12pt}
+    {\fontsize{7}{11}\selectfont #1}
+
+\ShowInstanceValues{heading}{section}
+\ShowInstanceValues{headformat}{section}
+
+\section{\kant[1][1]}   Normal following text.  \kant[2][1-2]
+
+The declaration for this section was:
+\begin{verbatim}
+\titleformat{\section}[hang]
+    {\huge\fillast\color{blue}}
+    {\scshape section \thesection}
+    {7.12pt}
+    {\fontsize{7}{11}\selectfont #1}
+\end{verbatim}
+
+
+%------------------------------
+
+
+\titleformat{\section}[display]
+    {\normalfont\sffamily\large}
+    {\textbf{Notes \Alph{section}}}
+    {11pt}
+    {\textcolor{red}{#1}}
+
+\ShowInstanceValues{heading}{section}
+\ShowInstanceValues{headformat}{section}
+
+\section{A display section}  \kant[1][5-6]
+
+The declaration for this section was:
+\begin{verbatim}
+\titleformat{\section}[display]
+    {\normalfont\sffamily\large}
+    {\textbf{Notes \Alph{section}}}
+    {11pt}
+    {\textcolor{red}{#1}}
+\end{verbatim}
+
+\end{document}
+%{% endraw %}

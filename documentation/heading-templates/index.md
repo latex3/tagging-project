@@ -143,10 +143,14 @@ next example:
 
 ### 1b. Implement layout styles
 
+Not yet done.
+
 
 
 
 ### 1c. Interface to page styles
+
+Not yet done.
 
 
 
@@ -200,23 +204,34 @@ which makes use of the functionality in 3 places.
 
 ### 2a-2e. titlesec
 
-The [titlesec](https://ctan.org/pkg/titlesec) package is currently
-incompatible with the LaTeX tagging code, and this example
-demonstrates that no PDF is generated and just the error log is shown.
+The [titlesec](https://ctan.org/pkg/titlesec) package is incompatible
+with the LaTeX tagging code. As it is used in many document classes we
+reimplement is user interface using the new template approach for
+headings. This emulation is under way and the current section tracks
+the parts that are already emulated.
 
-It is included here as it is expected that an accessible version of
-this package functionality will be developed soon as part of a wider
-effort to implement LaTeX section headings via a new template
-interface producing accessible PDF outputs.
-
-
-```latex`
-{% include_relative titlesec-01.tex %}
-```
 
 ### 2a. Emulate titlesec's `\titleformat`
 
-Not yet done.
+The `\titleformat` declaration is one of the two main interfaces
+offered by the package to adjust the heading layout. It is now fully
+emulated as shown in the examples below. Some "layout styles" (in the
+optional argument) are not yet available as these are developed as
+part of 1b above. If such a style is used, e.g., `frame`, it will be
+automatically replaced by `block`. This limitation will be automatically
+lifted with the completion of 1b.
+
+```latex`
+{% include_relative 2a-titlesec-01.tex %}
+```
+
+The `\titleformat` declaration can also be used with a `*` in which
+case it only takes 2 arguments. This form is meant for simpler layout
+adjustments as shown in the next example.
+
+```latex`
+{% include_relative 2a-titlesec-02.tex %}
+```
 
 
 ### 2b. Emulate titlesec's `\titlespacing`
