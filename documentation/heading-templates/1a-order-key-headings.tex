@@ -45,20 +45,20 @@
 %
 
 \EditInstance{heading}{section}
- { prefix = Section,
+ { text = Section,
    heading-decls = \normalfont \sffamily \large \bfseries \centering ,
    title-decls = \Large
  }
 \DeclareInstance{headformat}{section}{display}
  { heading-indent = 0pt,
-   order = { separator-a, prefix, separator-b, number, separator-c, title},
+   order = { separator-a, text, separator-b, number, separator-c, title},
    separator-a = \hspace*{1em}\hrulefill\ ,
    separator-b = \nobreakspace,
    separator-c = \ \hrulefill \hspace*{1em}\linebreak
  }
 
 \EditInstance{heading}{subsection}
- { prefix = \S,
+ { text = \S,
    punct = \AddPunct{.} ,
    heading-decls = \sffamily \bfseries
  }
@@ -78,15 +78,16 @@
 \subsubsection{A subsubsection title} \kant[4]
 
 
-% To look at the current instance values one can use:
+% We need a special setting to show the instance values without
+% stopping as that would generate a return code of 1 which wouldn't
+% work on the website:
 %
-%   \ShowInstanceValues{heading}{chapter}
-%   \ShowInstanceValues{headformat}{chapter}
-%
-% However, This can't be used on the website installation of LaTeX as
-% it generates a non-zero return code! For this you need to run the
-% document locally.
+\ExplSyntaxOn
+  \msg_redirect_name:nnn{template}{show-values}{note}
+\ExplSyntaxOff
 
+\ShowInstanceValues{heading}{chapter}
+\ShowInstanceValues{headformat}{chapter}
 
 \end{document}
 
