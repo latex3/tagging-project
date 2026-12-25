@@ -206,7 +206,7 @@ which makes use of the functionality in 3 places.
 
 The [titlesec](https://ctan.org/pkg/titlesec) package is incompatible
 with the LaTeX tagging code. As it is used in many document classes we
-reimplement is user interface using the new template approach for
+reimplement its user interface using the new template approach for
 headings. This emulation is under way and the current section tracks
 the parts that are already emulated.
 
