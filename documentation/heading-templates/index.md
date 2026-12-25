@@ -118,7 +118,7 @@ but lets you experiment with the mechanism and its results.
 
 
 ```latex
-{% include_relative order-key-01.tex %}
+{% include_relative 1a-order-key-01.tex %}
 ```
 
 The new mechanism has also been applied in the templates used to
@@ -127,7 +127,7 @@ changes are made to the plain instance of type theoremstyle to exhibit
 some of the features:
 
 ```latex
-{% include_relative order-key-theorem.tex %}
+{% include_relative 1a-order-key-theorem.tex %}
 ```
 
 We have also replaced the initial templates for heading commands to
@@ -136,7 +136,7 @@ next example:
 
 
 ```latex
-{% include_relative order-key-headings.tex %}
+{% include_relative 1a-order-key-headings.tex %}
 ```
 
 
@@ -248,13 +248,13 @@ uppercasing all headings and a few others. The test document below
 shows the main options.
 
 ```latex`
-{% include_relative titlesec-options-01.tex %}
+{% include_relative 2c-titlesec-options-01.tex %}
 ```
 
 Another example using the article class and some other options by default:
 
 ```latex`
-{% include_relative titlesec-options-02.tex %}
+{% include_relative 2c-titlesec-options-02.tex %}
 ```
 
 There are a few more options, e.g., those related to page styles. These
@@ -296,7 +296,7 @@ usage of the package would just have a line like
 `\usepackage[Lenny][fncychap]` in the preamble).
 
 ```latex
-{% include_relative fncychap-01.tex %}
+{% include_relative 2f-fncychap-01.tex %}
 ```
 
 In this second example a customized design is exhibited showing that
@@ -304,7 +304,7 @@ freeform customizations as offered by the package work as well and
 result in tagged and accessible chapter headings.
 
 ```latex
-{% include_relative fncychap-02.tex %}
+{% include_relative 2f-fncychap-02.tex %}
 ```
 
 
@@ -323,7 +323,7 @@ compatible with LaTeX's tagging functionality.
 
 
 ```latex
-{% include_relative tocloft-01.tex %}
+{% include_relative 2h-tocloft-01.tex %}
 ```
 
 
