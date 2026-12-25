@@ -45,20 +45,20 @@
 %
 
 \EditInstance{heading}{section}
- { prefix = Section,
+ { text = Section,
    heading-decls = \normalfont \sffamily \large \bfseries \centering ,
    title-decls = \Large
  }
 \DeclareInstance{headformat}{section}{display}
  { heading-indent = 0pt,
-   order = { separator-a, prefix, separator-b, number, separator-c, title},
+   order = { separator-a, text, separator-b, number, separator-c, title},
    separator-a = \hspace*{1em}\hrulefill\ ,
    separator-b = \nobreakspace,
    separator-c = \ \hrulefill \hspace*{1em}\linebreak
  }
 
 \EditInstance{heading}{subsection}
- { prefix = \S,
+ { text = \S,
    punct = \AddPunct{.} ,
    heading-decls = \sffamily \bfseries
  }
