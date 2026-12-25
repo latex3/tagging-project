@@ -7,8 +7,6 @@
 \usepackage{color,kantlipsum}
 \usepackage[explicit]{titlesec}
 
-\scrollmode % for the \ShowInstanceValues below
-
 \begin{document}
 
 \title{Testing \texttt{\string\titleformat} declarations}
@@ -16,6 +14,14 @@
 \maketitle
 
 \section{A Standard Section}  \kant[1][1-2]
+
+% We need a special setting to show the instance values without
+% stopping as that would generate a return code of 1 which wouldn't
+% work on the website:
+%
+\ExplSyntaxOn
+  \msg_redirect_name:nnn{template}{show-values}{note}
+\ExplSyntaxOff
 
 \ShowInstanceValues{heading}{section}
 \ShowInstanceValues{headformat}{section}
