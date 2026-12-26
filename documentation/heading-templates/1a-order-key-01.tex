@@ -27,13 +27,13 @@
 
 \DeclareTemplateInterface{threeargs}{trial}{3}{
 %
-%  In the order key it supports ordering of prefix,number,title,punct,note and
-%  3 customizable separators. The default makes use of all of them, but as prefix
+%  In the order key it supports ordering of text,number,title,punct,note and
+%  3 customizable separators. The default makes use of all of them, but as text
 %  is \NoValue and separator-a is empty nothing is typeset for them
 %
-  ,order       : commalist = {prefix,separator-a,number,separator-b,title,
+  ,order       : commalist = {text,separator-a,number,separator-b,title,
                               punct,separator-c,note}
-  ,prefix      : tokenlist = \NoValue
+  ,text        : tokenlist = \NoValue
   ,number      : tokenlist = 4711
   ,punct       : tokenlist = .
   ,separator-a : tokenlist =
@@ -46,7 +46,7 @@
 %
   ,heading-decls: tokenlist =
 %
-  ,prefix-decls : tokenlist =
+  ,text-decls   : tokenlist =
   ,number-decls : tokenlist =
   ,punct-decls  : tokenlist =
   ,note-decls   : tokenlist =
@@ -58,7 +58,7 @@
 % already at this point.
 % The one for note adds (...) by default.
 %
-  ,prefix-format : function{1} = #1
+  ,text-format   : function{1} = #1
   ,number-format : function{1} = #1
   ,punct-format  : function{1} = \AddPunct{#1}
   ,note-format   : function{1} = (#1)
@@ -75,7 +75,7 @@
 %  are straight forward (see documentation).
 %
   ,order       = \l__trial_order_clist
-  ,prefix      = \l__trial_prefix_tl
+  ,text        = \l__trial_text_tl
   ,number      = \l__trial_number_tl
   ,punct       = \l__trial_punct_tl
   ,separator-a = name {l__trial_separator-a_tl} % special because of 1 and - in the name
@@ -84,13 +84,13 @@
 %
   ,heading-decls = \l__trial_heading_decls_tl
 %
-  ,prefix-decls  = \l__trial_prefix_decls_tl
+  ,text-decls    = \l__trial_text_decls_tl
   ,number-decls  = \l__trial_number_decls_tl
   ,punct-decls   = \l__trial_punct_decls_tl
   ,title-decls   = \l__trial_title_decls_tl
   ,note-decls    = \l__trial_note_decls_tl
 %
-  ,prefix-format = \__trial_prefix_format:n
+  ,text-format   = \__trial_text_format:n
   ,number-format = \__trial_number_format:n
   ,punct-format  = \__trial_punct_format:n
   ,title-format  = \__trial_title_format:n
@@ -120,7 +120,7 @@
     \l__trial_heading_decls_tl
     \template_process_order_clist:nnn
      { trial }{ order }
-     { note, number, prefix, punct, separator-a, separator-b, separator-c, title }
+     { note, number, text, punct, separator-a, separator-b, separator-c, title }
   %
     \par
   \group_end:
@@ -140,7 +140,7 @@
 
 
 \DeclareInstance{threeargs}{section}{trial}{
-    prefix        = §
+    text          = §
    ,separator-a   =       % no space
    ,heading-decls = \large\bfseries
    ,title-decls   = \scshape
@@ -148,10 +148,10 @@
 }
 
 \DeclareInstance{threeargs}{chapter}{trial}{
-    prefix        = Chapter
+    text          = Chapter
    ,separator-a   = \ \rule[-10pt]{2pt}{50pt}\
    ,separator-b   = \\[10pt]
-   ,order         = {number,separator-a,prefix,separator-b,title,punct} % no note
+   ,order         = {number,separator-a,text,separator-b,title,punct} % no note
    ,heading-decls = \Large\bfseries
    ,title-decls   = \Huge\mdseries\scshape
 }
@@ -200,8 +200,8 @@
 \mynotes{Use the optional argument for parameter changes:}
 
 \head{default}
-     [prefix=Chapter,separator-a=\ ,title-decls=\itshape]
-     {Title}[prefix added]
+     [text=Chapter,separator-a=\ ,title-decls=\itshape]
+     {Title}[prefix text added]
 
 
 \mynotes{Use section template instead:}
@@ -214,8 +214,8 @@
 
 
 \head{section}
-     [prefix=Chapter,separator-a=\ ,title-decls=\itshape]
-     {Title}[prefix added]
+     [text=Chapter,separator-a=\ ,title-decls=\itshape]
+     {Title}[prefix text added]
 
 
 \head{default}
