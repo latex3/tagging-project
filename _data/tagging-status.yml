@@ -630,8 +630,8 @@
   included-in: [tlc3, arxiv10, ol10]
   priority: 2
   references: [1,2]
-  issues: [712,851,857,919,1033,1341,1407,1696]
-  closed-issues: [28,77,803,811,846,848,850,852,859,875,981,1638]
+  issues: [712,851,857,919,1033,1341,1696]
+  closed-issues: [28,77,803,811,846,848,850,852,859,875,981,1407,1638]
   tests: true
   package-repository: "https://github.com/latex3/latex2e"
   updated: 2026-10-31
@@ -7328,9 +7328,9 @@
   status: compatible
   included-in: [ol0.02]
   priority: 9
-  tests: true
-  comments: "No longer seems necessary."
-  updated: 2026-08-27
+  tests: excluded
+  comments: "No longer seems necessary. Tests excluded, removed from texlive."
+  updated: 2026-12-29
 
 - name: hyperref
   type: package
@@ -10617,13 +10617,13 @@
 
 - name: newfile
   type: package
-  status: partially-compatible
+  status: compatible
   included-in: [ol0.02]
   priority: 9
   tests: true
-  issues: [1785]
+  closed-issues: [1785]
   package-repository: "https://github.com/LaTeX-Package-Repositories/herries-press"
-  updated: 2026-12-24
+  updated: 2026-12-29
 
 - name: newfloat
   type: package
