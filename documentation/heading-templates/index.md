@@ -332,3 +332,24 @@ compatible with LaTeX's tagging functionality.
 
 ## 4. memoir Class
 
+## 6.  Additional `memoir` class integration tasks
+
+### 6b.  Implement general `+= `key syntax
+
+We have extended the parser for both templates and general keyvals (`l3keys`) to
+allow the syntax `<key> += <value>` to be used to extend or add to an existing
+key value, where that is appropriate for the key type. For example, if the key
+stores a length, then
+```latex
+key-one  = 10pt,
+...
+key-one += 5pt
+```
+would result in the underlying variable holding a value of 15 pt. Similarly,
+for a key taking a series of tokens
+```latex
+key-two  = abc,
+...
+key-two += def
+```
+would lead to a sorted value of `abcdef`.
