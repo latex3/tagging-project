@@ -353,3 +353,8 @@ key-two  = abc,
 key-two += def
 ```
 would lead to a sorted value of `abcdef`.
+
+A full demonstration is shown in the demonstration file:
+```latex
+{% include_relative 6a-key-adjustment.tex %}
+```
